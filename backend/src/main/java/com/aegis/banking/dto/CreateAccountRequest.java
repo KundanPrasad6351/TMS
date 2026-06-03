@@ -11,7 +11,7 @@ public record CreateAccountRequest(
     @NotNull AccountType accountType,
     @NotBlank @Pattern(regexp = "^\\d{14}$", message = "account number must be 14 digits") String accountNumber,
     @NotBlank String confirmAccountNumber,
-    @NotBlank @Pattern(regexp = "^\\d{4,6}$", message = "PIN must be 4 to 6 digits") String transactionPin,
+    @NotBlank @Pattern(regexp = "^\\d{4}$", message = "PIN must be exactly 4 digits") String transactionPin,
     @NotBlank String confirmTransactionPin
 ) {
 }

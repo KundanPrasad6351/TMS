@@ -6,7 +6,7 @@ import jakarta.validation.constraints.Pattern;
 public record ChangeTransactionPinRequest(
     @NotBlank String accountNumber,
     @NotBlank String oldPin,
-    @NotBlank @Pattern(regexp = "^\\d{4,6}$") String newPin,
+    @NotBlank @Pattern(regexp = "^\\d{4}$", message = "PIN must be exactly 4 digits") String newPin,
     @NotBlank String confirmNewPin
 ) {
 }

@@ -52,10 +52,6 @@ import { AuthService } from './services/auth.service';
               </div>
             </div>
             <span class="spacer"></span>
-            <button mat-icon-button class="notification" aria-label="Notifications">
-              <mat-icon>notifications</mat-icon>
-              <span>3</span>
-            </button>
             <mat-slide-toggle (change)="toggleTheme($event.checked)">Dark</mat-slide-toggle>
             <button mat-stroked-button class="logout" aria-label="Logout" (click)="auth.logout()"><mat-icon>logout</mat-icon>Logout</button>
           </mat-toolbar>
@@ -80,8 +76,6 @@ import { AuthService } from './services/auth.service';
     .header-user { display: flex; align-items: center; gap: 12px; }
     .avatar { width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(135deg, #2563eb, #10b981); color: #fff; font-weight: 800; }
     .spacer { flex: 1; }
-    .notification { position: relative; margin-right: 8px; }
-    .notification span { position: absolute; top: 6px; right: 5px; min-width: 17px; height: 17px; border-radius: 999px; background: var(--danger); color: #fff; font-size: 10px; line-height: 17px; }
     .logout { margin-left: 12px; border-radius: 999px; }
     .logout mat-icon { margin-right: 6px; }
     @media (max-width: 860px) {
